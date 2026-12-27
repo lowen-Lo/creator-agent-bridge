@@ -1,0 +1,5 @@
+simulations[1]	screen_creators	HTTP_429	调用端至少等待 15 秒后再试。
+simulations[2]	screen_creators	HTTP_401	停止调用，请用户在业务端重新认证。
+simulations[3]	screen_creators	HTTP_403	停止调用，请项目负责人核查权限与归属。
+simulations[4]	screen_creators	invalid_json	核对缺失或格式异常的数据后重新检查。
+simulations[5]	screen_creators	missing_field	核对缺失或格式异常的数据后重新检查。
