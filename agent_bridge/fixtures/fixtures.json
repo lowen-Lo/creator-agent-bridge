@@ -1,0 +1,94 @@
+{
+  "authorizedProjectIds": ["P01", "P02", "P03"],
+  "criteria": {"followerMin": 10000, "avgViewsMin": 5000},
+  "creators": [
+    {
+      "creatorId": "C01", "name": "Studio Apricot", "platform": "TikTok",
+      "region": "US", "language": "en", "skinTone": "medium", "gender": "female",
+      "followers": 85000, "avgViews": 31000, "hasContact": true
+    },
+    {
+      "creatorId": "C02", "name": "Linen Demo", "platform": "TikTok",
+      "region": "CA", "language": "fr", "skinTone": "light", "gender": "female",
+      "followers": 120000, "avgViews": 24000, "hasContact": true
+    },
+    {
+      "creatorId": "C03", "name": "Apricot Lab", "platform": "TikTok",
+      "region": "US", "language": "en", "skinTone": "deep", "gender": "male",
+      "followers": 120000, "avgViews": 24000, "hasContact": true
+    },
+    {
+      "creatorId": "C04", "name": "Studio Moss", "platform": "TikTok",
+      "region": "GB", "language": "en", "skinTone": "medium", "gender": "female",
+      "followers": 67000, "avgViews": 24000, "hasContact": true
+    },
+    {
+      "creatorId": "C05", "name": "Sample Indigo", "platform": "TikTok",
+      "region": "JP", "language": "ja", "skinTone": "light", "gender": "male",
+      "followers": 10000, "avgViews": 5000, "hasContact": true
+    },
+    {
+      "creatorId": "C06", "name": "Demo Umber", "platform": "TikTok",
+      "region": "US", "language": "en", "skinTone": "deep", "gender": "male",
+      "followers": 410000, "avgViews": 99000, "hasContact": false
+    },
+    {
+      "creatorId": "C07", "name": "Studio Saffron", "platform": "YouTube",
+      "region": "US", "language": "en", "skinTone": "medium", "gender": "female",
+      "followers": 290000, "avgViews": 84000, "hasContact": true
+    },
+    {
+      "creatorId": "C08", "name": "Sample Lilac", "platform": "TikTok",
+      "region": "CA", "language": "en", "skinTone": "light", "gender": "female",
+      "followers": 9999, "avgViews": 6000, "hasContact": true
+    }
+  ],
+  "projects": [
+    {
+      "projectId": "P02", "expired": false,
+      "creatorIds": ["C01", "C02", "C03", "C01", "C04", "C05"],
+      "directory": {
+        "C01": "apricot@example.invalid",
+        "C02": "invalid-address",
+        "C03": " Apricot@EXAMPLE.invalid ",
+        "C04": "moss@example.invalid",
+        "C05": "indigo@example.invalid"
+      },
+      "history": {"C04": "queued", "C05": "sent"}
+    },
+    {
+      "projectId": "P03", "expired": true,
+      "creatorIds": ["C01"],
+      "directory": {"C01": "apricot@example.invalid"},
+      "history": {}
+    }
+  ],
+  "threads": [
+    {
+      "threadId": "T01", "projectId": "P02", "creatorId": "C05", "currency": "USD",
+      "deliverables": [{"deliverableId": "D01", "title": "15 秒试色视频"}],
+      "negotiationItems": [{"deliverableId": "D01", "amount": 25000}]
+    },
+    {
+      "threadId": "T02", "projectId": "P03", "creatorId": "C01", "currency": "USD",
+      "deliverables": [
+        {"deliverableId": "D02", "title": "30 秒上妆演示"},
+        {"deliverableId": "D03", "title": "7 天使用回访"}
+      ],
+      "negotiationItems": [{"deliverableId": "D02", "amount": 40000}]
+    }
+  ],
+  "inviteResults": [
+    {"projectId": "P01", "creatorId": "C01", "status": "queued", "reason": null},
+    {"projectId": "P01", "creatorId": "C02", "status": "skipped", "reason": "no_email"},
+    {"projectId": "P01", "creatorId": "C03", "status": "duplicate", "reason": "duplicate_email"},
+    {"projectId": "P01", "creatorId": "C04", "status": "failed", "reason": "drain_budget_exceeded"}
+  ],
+  "simulations": [
+    {"tool": "screen_creators", "params": {}, "response": {"status": 429, "retryAfter": 15, "body": "FAKE_PRIVATE_DETAIL"}},
+    {"tool": "screen_creators", "params": {}, "response": {"status": 401, "body": "FAKE_PRIVATE_DETAIL"}},
+    {"tool": "screen_creators", "params": {}, "response": {"status": 403, "body": "FAKE_PRIVATE_DETAIL"}},
+    {"tool": "screen_creators", "params": {}, "response": "{\"status\":"},
+    {"tool": "screen_creators", "params": {}, "response": {"body": "FAKE_PRIVATE_DETAIL"}}
+  ]
+}
